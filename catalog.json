@@ -26,5 +26,12 @@
     "database_env_vars": [
       "OPENFIN8_EU_DATABASE_URL"
     ]
+  },
+  {
+    "service_type": "openfin8:au",
+    "binary": "openfin8-au",
+    "database_env_vars": [
+      "OPENFIN8_AU_DATABASE_URL"
+    ]
   }
 ]

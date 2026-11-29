@@ -77,7 +77,7 @@ institution's instance serves whichever role its environment plays.
 | `openfin8:uk` | United Kingdom | OBL Read/Write API v3.1.x | serving: the intent consent model, FAPI/JWS, the envelope codec, aisp/pisp/cbpii, events |
 | `openfin8:br` | Brazil | Open Finance Brasil | designed (BR profile on the kernel) |
 | `openfin8:eu` | European Union | Berlin Group openFinance | serving: the consent + authorisation model, the SCA ceremonies, eIDAS, PIS/baskets, AIS/PIIS, events |
-| `openfin8:au` | Australia | CDR | designed |
+| `openfin8:au` | Australia | CDR | serving: the sharing-arrangement consent model + the 90-day reauthorisation rule, the CDR Register ceremony (PAR + PKCE + mTLS, LoA, PPID), the banking/common data planes, the consumer consent dashboard, the 90-day notices |
 
 ## Specification licensing
 
@@ -109,7 +109,7 @@ ebank consent dashboard reaches it through the BFF like any service.
 | [`OpenFin8/openfin8-uk`](https://github.com/OpenFin8/openfin8-uk) | the UK adapter |
 | [`OpenFin8/openfin8-br`](https://github.com/OpenFin8/openfin8-br) | the Brazil adapter (designed) |
 | [`OpenFin8/openfin8-eu`](https://github.com/OpenFin8/openfin8-eu) | the EU adapter |
-| [`OpenFin8/openfin8-au`](https://github.com/OpenFin8/openfin8-au) | the Australia adapter (designed) |
+| [`OpenFin8/openfin8-au`](https://github.com/OpenFin8/openfin8-au) | the Australia adapter (CDR) |
 | [`OpenFin8/openfin8-eopenca`](https://github.com/OpenFin8/openfin8-eopenca) | eOpenCA - the recipient app |
 | [`OpenFin8/openfin8-e2e`](https://github.com/OpenFin8/openfin8-e2e) | the recipient-journey e2e suite |
 | [`OpenFin8/openfin8-site`](https://github.com/OpenFin8/openfin8-site) | this site (openfin8.dev) |

@@ -64,10 +64,10 @@ graph TD
 | Aspect | Value |
 |---|---|
 | Vertical / org | `openfin8` / [OpenFin8](https://github.com/OpenFin8) |
-| Service types | `openfin8:ca`, `openfin8:us`, `openfin8:uk`, `openfin8:eu` (+ designed `br/au`) |
+| Service types | `openfin8:ca`, `openfin8:us`, `openfin8:uk`, `openfin8:eu`, `openfin8:au` (+ designed `br`) |
 | Database (DBX §6.6) | `openfin8` (database-per-vertical) |
-| Schemas (schema-per-service) | `openfin8_ca`, `openfin8_us`, `openfin8_uk`, `openfin8_eu` |
-| Env prefixes | `OPENFIN8_CA_*`, `OPENFIN8_US_*`, `OPENFIN8_UK_*`, `OPENFIN8_EU_*` |
+| Schemas (schema-per-service) | `openfin8_ca`, `openfin8_us`, `openfin8_uk`, `openfin8_eu`, `openfin8_au` |
+| Env prefixes | `OPENFIN8_CA_*`, `OPENFIN8_US_*`, `OPENFIN8_UK_*`, `OPENFIN8_EU_*`, `OPENFIN8_AU_*` |
 | Event families | `openfin8:ca:*` etc. (grammar `openfin8:{xx}:{resource}:{operation}`) |
 | OAuth scopes | `openfin8:{xx}:consents:read`, `openfin8:{xx}:accountbasic:read`, ... |
 | Stream families / workloads | `openfin8-ca` etc. |
@@ -139,8 +139,21 @@ bank8 reaches OpenFin8 via BFF service calls only.
   extended services, the e2e journey, the published spec + the site
   unit. Remaining: the browser SCA page + the resolved-QSEALC-material
   verification.
-- **`openfin8:br` / `openfin8:au`**: each lands as a thin profile +
-  wire family per the same contract (the UK and EU shape).
+- **`openfin8:au` - serving**: the CDR banking data-holder surface -
+  the sharing-arrangement consent model with the 90-day
+  reauthorisation rule (never a silent extension), the `POST
+  /cdrArrangement` revocation endpoint plus the consumer dashboard
+  revocation (two doors, one terminal record), the CDR
+  Register-mediated ceremony (PAR + PKCE + mTLS, Levels of Assurance,
+  the pairwise pseudonymous identifiers), the `{data, links, meta}`
+  envelope + the CDR error/versioning rules, the banking + common
+  data planes behind the arrangement chokepoint, the mandated
+  consumer consent dashboard (view/revoke + the CX wording) with the
+  90-day notices, discovery, the published spec + the site unit.
+  Remaining: the e2e journey, and the live CDR Register sandbox
+  credentials (a fixture Register stands in for dev/e2e).
+- **`openfin8:br`**: lands as a thin profile + wire family per the
+  same contract (the UK and EU shape).
 
 ---
 
