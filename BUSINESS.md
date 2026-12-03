@@ -1,5 +1,7 @@
 # openfin8 - Business Requirements & Functionality
 
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Open Finance
+
 > Consent-first financial data sharing: the open-finance vertical of
 > the Sentin8 platform. Open banking for every jurisdiction; open
 > finance as the umbrella.

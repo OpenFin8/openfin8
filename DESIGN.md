@@ -1,5 +1,7 @@
 # openfin8 - Detailed Design Document
 
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Open Finance
+
 > The open-finance vertical: architecture, boundaries, and the
 > composition contract. Per-service wire-level design lives in each
 > repository's `DESIGN.md`; this document is the

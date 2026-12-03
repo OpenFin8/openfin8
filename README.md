@@ -2,7 +2,7 @@
 
 **Website: [openfin8.dev](https://openfin8.dev/)** - the full documentation lives there.
 
-**Secure Post-Quantum-Safe Consent-First Open Finance Platform That Heals and Scales Itself.**
+**Autonomous, Quantum-Safe, Ultra-Low-Latency Open Finance** - consent first, every time.
 
 Consent-first financial data sharing for every jurisdiction - US,
 Canada, UK, with Brazil, EU, and Australia designed on the same
