@@ -14,7 +14,7 @@
 - Facades: platform `sentin8` git tag `sdk-v1.0.6`; the kernel crate
   `openfin8-core` (its own repo, lib-only); country services link the
   **bank8 facade** (`bank8 = { git = "https://github.com/Bank8-dev/bank8-sdk",
-  tag = "bank8-v1.1.1" }`) - there is no `openfin8-sdk` facade yet.
+  tag = "bank8-v1.0.1" }`) - there is no `openfin8-sdk` facade yet.
 - Registry: `catalog.json` + `site-openfin8.json` (group root).
 
 ## Repository map
