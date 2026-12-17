@@ -11,7 +11,7 @@
 - Domain unit: **vertical**. GitHub org: `OpenFin8`.
 - Group version: **no VERSION file, by intent** (state recorded here; do
   not add one without an owner decision).
-- Facades: platform `sentin8` git tag `sdk-v1.1.5`; the kernel crate
+- Facades: platform `sentin8` git tag `sdk-v1.0.6`; the kernel crate
   `openfin8-core` (its own repo, lib-only); country services link the
   **bank8 facade** (`bank8 = { git = "https://github.com/Bank8-dev/bank8-sdk",
   tag = "bank8-v1.1.1" }`) - there is no `openfin8-sdk` facade yet.
