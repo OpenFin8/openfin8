@@ -10,7 +10,7 @@
 ## 1. Scope & Context
 
 **What this vertical is.** The consent and data-sharing layer of the
-Sentin8 platform, split out of bank8 (OBVERT-1,
+Sentin8 platform, split out of bank8 (
 `design/sentin8-openfin8-vertical-split-design.md`) because the
 standards it serves moved from open banking to open finance: the
 layer's data sources are cross-sector and banking is its first

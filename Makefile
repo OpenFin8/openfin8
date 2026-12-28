@@ -74,7 +74,7 @@ status: ## Per-repo HEADs
 # fragments into a temp aggregate in /tmp, so the CLI's own vertical-root
 # fallback (target/release under the registry's parent dir) can never see
 # this group's dev builds — binary resolution depends entirely on
-# Binary paths are enrollment-recorded (BINPATH-1: captain:binary:{service_type}).
+# Binary paths are enrollment-recorded (captain:binary:{service_type}).
 # repos (each ships a service-registration.json) plus the Flutter app
 # (openfin8-eopenca, vertical: bank8 — its fragment lists it under
 # "apps"); the openfin8-core KERNEL is NOT enrolled — the registry needs
@@ -134,7 +134,7 @@ export SENTIN8_LOG_DIR="$(TREE_ROOT)/logs"; \
 export SENTIN8_CAPTAIN_SOCK="$(SENTIN8_RUN_DIR)/captain.sock"
 endef
 
-start: ## Start THIS group: platform base + openfin8 (STARTSCOPE-1; captain boots scoped or joins live)
+start: ## Start THIS group: platform base + openfin8 (captain boots scoped or joins live)
 	@test -f $(ROOT_ENV) || { echo "ERROR: no $(ROOT_ENV) — copy .env.example" >&2; exit 1; }
 	export SENTIN8_PG_POOL_MAX=$${SENTIN8_PG_POOL_MAX:-8}; \
 	set -a; . $(ROOT_ENV); set +a; \
@@ -154,7 +154,7 @@ if [ "$$INFRA_UP" != "yes" ]; then \
 		echo "→ captain up — starting openfin8 via API (idempotent): $(FLEET_TYPES)"; \
 		$(CLI_RUN) captain start "$(FLEET_TYPES)"; \
 	else \
-		echo "→ captain down — scoped boot (platform base + openfin8:ca/us/uk/eu, STARTSCOPE-1)"; \
+		echo "→ captain down — scoped boot (platform base + openfin8:ca/us/uk/eu)"; \
 		export SENTIN8_SERVICES="$(FLEET_SCOPE)"; \
 		$(CLI_RUN) captain start; \
 	fi
